@@ -12,3 +12,4 @@ try {
     error_log($e->getMessage()); 
     exit('Something went wrong. Please try again.');
 }
+
